@@ -5,4 +5,4 @@
 bevindingen:
 
 * de [datocms calender plugin](https://www.datocms.com/marketplace/plugins/i/datocms-plugin-content-calendar) is helaas alleen voor ingplande pubicaties van posts.
-[issue link](https://github.com/users/RBadeloe/projects/3/views/1?pane=issue&itemId=68526734)
+
