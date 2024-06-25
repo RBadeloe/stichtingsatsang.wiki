@@ -23,3 +23,10 @@ seminar article toegevoegd in code en datocms. fixed article styling to grow wit
 
  de [datocms calender plugin](https://www.datocms.com/marketplace/plugins/i/datocms-plugin-content-calendar) is helaas alleen voor ingplande pubicaties van posts.
 
+## Vercel issues
+
+![image](https://github.com/RBadeloe/stichtingsatsang/assets/48018083/8008045b-4875-4d80-8480-0ae7c7c364b4)
+
+
+[merged one-page-sveltekit met main branch in forked repo](https://github.com/NBadeloe/stichtingsatsang/pull/2/)(voorlopig staat de website online via vercel in een fork van de originele repo)
+
