@@ -13,6 +13,10 @@ seminar article toegevoegd in code en datocms. fixed article styling to grow wit
 
 ###  opties
 
+gekozen optie:
+![image](https://github.com/RBadeloe/stichtingsatsang/assets/48018083/7aeb25f1-c590-480a-ac76-f240e0a386be)
+
+
 ![image](https://github.com/RBadeloe/stichtingsatsang/assets/48018083/d76f465b-a8b0-405f-9663-07914de3560b)
 ![image](https://github.com/RBadeloe/stichtingsatsang/assets/48018083/46853e1b-e5ba-4f02-a885-e89db153f2a0)
 ![image](https://github.com/RBadeloe/stichtingsatsang/assets/48018083/e84fa838-0722-4558-87d2-1d1cdc250b06)
