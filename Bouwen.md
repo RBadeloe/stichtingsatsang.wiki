@@ -1,3 +1,5 @@
+## Datocms
+### Graphql
 ## Tijdformaat
 
 De data wordt opgehaald vanuit datocms met behulp van GraphQL.Om de tijd leesbaarder te maken, moet ik het formaat aanpassen. GraphQL levert de datum in het volgende formaat:
