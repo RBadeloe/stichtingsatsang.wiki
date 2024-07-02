@@ -56,8 +56,10 @@ SvelteKit is een modern framework voor het bouwen van snelle en schaalbare webap
 
    - Voeg de volgende code toe aan query.js in de libs/utils map om de DatoCMS client te configureren:
 
-     ```javascript
-    import { PUBLIC_DATOCMS_READ_ONLY_API_TOKEN } from '$env/static/public'
+
+```javascript
+
+import { PUBLIC_DATOCMS_READ_ONLY_API_TOKEN } from '$env/static/public'
 export async function performGraphqlQuery({query, variables = {}}) {
   // perform the GraphQL request to the
   // DatoCMS Content Delivery API
@@ -73,57 +75,31 @@ export async function performGraphqlQuery({query, variables = {}}) {
   })
   return await response.json()
 }
-     ```
+
+```
 
 4. - Gebruik de DatoCMS client in je +page.js om content op te halen.
 
-     ```javascript
-     export const prerender = true;
-import { performGraphqlQuery } from '$lib/utils/query.js'
-export async function load({}) {
-  // retrieve the articles to show on the homepage
-  const responseData = await performGraphqlQuery({
-    query: `
-    {
-        allEvents(filter: {datum: {}}, orderBy: datum_ASC) {
-          id
-          titel
-          datum
-          omschrijving
-          locatie
-          toegang
-          soort
-        }
-        homepage {
-          introTekst
-          ramayanSatsang
-          hindiLes
-          seminar
-        }
-      }
-    `
+```javascript
+
+import { PUBLIC_DATOCMS_READ_ONLY_API_TOKEN } from '$env/static/public'
+export async function performGraphqlQuery({query, variables = {}}) {
+  // perform the GraphQL request to the
+  // DatoCMS Content Delivery API
+  const response = await fetch('https://graphql.datocms.com', {
+    method: 'POST',
+    headers: {
+      Authorization: `B
+earer ${PUBLIC_DATOCMS_READ_ONLY_API_TOKEN}`,
+    },
+    body: JSON.stringify({
+      query,
+      variables,
+    }),
   })
-
-  return responseData.data;
-  
+  return await response.json()
 }
-     ```
-
-5. **Weergeven van content in je Svelte-component**:
-   - Gebruik de opgehaalde data in je Svelte-component:
-
-     ```svelte
-     <script context="module">
-        export let data;
-  const items= data?.allEvents || [];
-     </script>
-
-     <ul>
-       {#each items as item}
-         <li>{item.title}</li>
-       {/each}
-     </ul>
-     ```
+```
 
 ### Graphql
 GraphQL in DatoCMS is een krachtige en flexibele manier om je content op te halen. In tegenstelling tot traditionele REST API's, waarbij je verschillende endpoints moet benaderen voor verschillende stukken data, kun je met GraphQL alle benodigde data in één enkele query opvragen. Dit maakt het efficiënter en gebruiksvriendelijker.
